@@ -1,0 +1,1 @@
+cmd > mklink .bashrc home-config/.bashrc

@@ -1,0 +1,35 @@
+[credential "***"]
+    provider = generic
+[user]
+    name = Mehdi Ben Salah
+    email = ***
+[alias]
+    st = status
+    s = status -s
+    df = diff
+    co = checkout
+    ci = commit
+    amend = commit --amend
+    br = branch
+    poule = pull
+    del = branch -d
+    uncommit = git reset --soft HEAD~1
+
+    fid = !git flow init -d
+    lg = log --color --abbrev-commit --graph --pretty=format:'%C(red)%>|(13)%h%C(reset) -%C(reset) %s %C(green)(%cr) %C(bold blue)<%an>%C(yellow)%d%C(reset)'
+
+    pushall = !git push && git co master && git push && git push --tags && git co develop
+    fresh = !git fetch && git co master && git pull && git remote prune origin && git co develop && git pull
+    freshm = !git co master && git pull && git remote prune origin
+
+    viewtags = tag -l --format='%(tag) %(subject)'
+    state = !"git fetch --prune ; git fetch --tags ; clear && git branch -vv && git status"
+    editconf = !$EDITOR -n -w ~/.config/git/config
+[gitflow "prefix"]
+    master = master/
+    develop = develop/
+    feature = feature/
+    release = release/
+    hotfix = hotfix/
+    support = support/
+    bugfix = bugfix/

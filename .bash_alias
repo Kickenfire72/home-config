@@ -1,0 +1,17 @@
+# Misc
+alias src="source ~/.bashrc"
+
+alias kc="kubectl"
+
+alias open="idea.cmd ."
+alias openp="pycharm.cmd ."
+alias openw="webstorm.cmd ."
+
+alias grep="grep --color"
+alias scalagrep="grep -nri --include='*.scala'"
+alias pomgrep="grep -nri -C 1 --include='pom.xml'"
+alias confgrep="grep -nri -C 3 --include='*.conf'"
+
+alias p="cd ${PROJECTS_DIRECTORY}/; browse ."
+
+alias cloan="grep \"<version>\" | awk '{sub(/\/.*/, \"\", \$1); print}' | awk '{  match(\$2, /<version>([^<]*)<\/version>/, arr);  if (RSTART) \$2 = arr[1];  print;}' | awk '{ temp = \$1; \$1 = \$2; \$2 = temp; print }' | sort -Vr | awk '{ temp = \$1; \$1 = \$2; \$2 = temp; print }' | column -t"
