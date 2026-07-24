@@ -1,17 +1,37 @@
 # Misc
+alias go="subl -n ~/notes-at/daily/*"
+alias hmm="subl -n ~/notes-at/env/*"
+alias cf="subl -n ~/.bashrc ~/.bash_alias ~/.bash_private ~/.bash_profile"
+alias cfaws="subl -n ~/.aws/*"
+
+alias awsp="aws_profile"
 alias src="source ~/.bashrc"
 
+alias aal="export AWS_DEFAULT_PROFILE=dev; export AWS_PROFILE=dev; export AWS_DEFAULT_REGION=eu-west-1; sso dev;"
+alias aalp="export AWS_DEFAULT_PROFILE=prod; export AWS_PROFILE=prod; export AWS_DEFAULT_REGION=eu-west-1; sso prod;"
+alias aalpus="export AWS_DEFAULT_PROFILE=prod; export AWS_PROFILE=prod; export AWS_DEFAULT_REGION=us-east-1; sso prod;"
+alias aalpap="export AWS_DEFAULT_PROFILE=prod; export AWS_PROFILE=prod; export AWS_DEFAULT_REGION=ap-northeast-1; sso prod;"
+
 alias kc="kubectl"
+alias kn="change_kube_context"
 
 alias open="idea.cmd ."
+alias openold="intelold.cmd ."
+alias opennew="intelnew.cmd ."
 alias openp="pycharm.cmd ."
 alias openw="webstorm.cmd ."
 
 alias grep="grep --color"
 alias scalagrep="grep -nri --include='*.scala'"
+alias pygrep="grep -nri --include='*.py'"
 alias pomgrep="grep -nri -C 1 --include='pom.xml'"
 alias confgrep="grep -nri -C 3 --include='*.conf'"
+alias pomgrepsmol="grep -nri --include='pom.xml'"
+alias scala13="grep -nri --include='pom.xml' '<scala.version>2.13'"
+alias scala1312="grep -nri --include='pom.xml' '<scala.version>2.13.12'"
 
-alias p="cd ${PROJECTS_DIRECTORY}/; browse ."
+alias tasks="cd \$(find ~/task-archives/ -type d | fzf)"
 
 alias cloan="grep \"<version>\" | awk '{sub(/\/.*/, \"\", \$1); print}' | awk '{  match(\$2, /<version>([^<]*)<\/version>/, arr);  if (RSTART) \$2 = arr[1];  print;}' | awk '{ temp = \$1; \$1 = \$2; \$2 = temp; print }' | sort -Vr | awk '{ temp = \$1; \$1 = \$2; \$2 = temp; print }' | column -t"
+
+alias scalaversion="grep -nri --include='pom.xml' '<scala.version>' | awk '{sub(/\/.*/, \"\", \$1); print}' | awk '{  match(\$2, /<scala.version>([^<]*)<\/scala.version>/, arr);  if (RSTART) \$2 = arr[1];  print;}' | awk '{ temp = \$1; \$1 = \$2; \$2 = temp; print }' | sort -Vr | awk '{ temp = \$1; \$1 = \$2; \$2 = temp; print }' | column -t"
