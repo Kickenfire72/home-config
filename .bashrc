@@ -1,5 +1,5 @@
 # Env Varaibles
-export USER_NAME=''
+export USER_NAME='saura'
 export PROJECTS_DIRECTORY="/c/Users/${USER_NAME}/projects/"
 export HOME_CONFIG_DIRECTORY="/c/Users/${USER_NAME}/home-config/"
 
